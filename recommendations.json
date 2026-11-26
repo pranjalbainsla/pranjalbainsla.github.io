@@ -1,10 +1,10 @@
 [
   {
     "title": "AI Safety Research Graph",
-    "url": "/ai-safety-graph/",
-    "note": "An interactive map of AI safety research I put together: 152 papers, blogs and posts across 8 sub-fields. Hover a node for the summary and the authors' own limitations.",
+    "url": "https://pranjalbainsla.github.io/ai-safety-graph/",
+    "note": "An interactive map of AI safety research I put together: 152 papers, blogs and posts across 8 sub-fields. Hover a node for the summary and stuff.",
     "from": "Pranjal",
-    "tags": ["ai", "safety", "research", "graph"]
+    "tags": ["ai-safety-research"]
   },
   {
     "title": "AI 2027",
