@@ -32,36 +32,6 @@
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #f6f7f9;
-    --bg-glow: #ffffff;
-    --panel: rgba(255, 255, 255, 0.94);
-    --panel-solid: #ffffff;
-    --border: #d5dbe3;
-    --text: #18202b;
-    --muted: #5b6878;
-    --faint: #a7b1bd;
-    --link: #c9d1db;
-    --halo: #f6f7f9;
-    --accent: #1f6fe0;
-    --focus: #000000;
-    --match: #c98a00;
-    --root: #18202b;
-    --root-text: #ffffff;
-    --shadow: 0 10px 30px rgba(20, 30, 50, 0.18);
-
-    --sf-I: #1f6fe0;
-    --sf-A: #d9660f;
-    --sf-S: #13955a;
-    --sf-E: #a23cc4;
-    --sf-C: #a88400;
-    --sf-R: #d6315a;
-    --sf-G: #0b8f95;
-    --sf-P: #6c4fd6;
-    --tint: #ffffff;
-  }
-}
 
 .sf-I { --c: var(--sf-I); }
 .sf-A { --c: var(--sf-A); }

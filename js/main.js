@@ -177,7 +177,8 @@ fetch('./recommendations.json', { cache: 'no-cache' })
   .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
   .then((data) => {
     const list = Array.isArray(data) ? data : data.recommendations || [];
-    const host = (u) => { try { return /^https?:$/.test(new URL(u).protocol) && new URL(u).hostname; } catch { return ''; } };
+    // Relative urls (e.g. /ai-safety-graph/) resolve against this page, so on-site pages can be postcards too.
+    const host = (u) => { try { const x = new URL(u, location.href); return /^https?:$/.test(x.protocol) && x.hostname; } catch { return ''; } };
     recommendations = list.filter((r) => r?.title && host(r.url)).map((r) => ({
       title: String(r.title),
       url: r.url,
