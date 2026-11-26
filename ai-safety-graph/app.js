@@ -292,8 +292,8 @@ function zoomToNode(d, k = 2.6) {
 }
 
 function nodeScreenPos(d) {
-  const t = d3.zoomTransform(svg.node());
-  return { x: t.applyX(d.x) + NODE_R[d.level] * t.k, y: t.applyY(d.y) };
+  const t = d3.zoomTransform(svg.node()), box = svg.node().getBoundingClientRect();
+  return { x: box.left + t.applyX(d.x) + NODE_R[d.level] * t.k, y: box.top + t.applyY(d.y) };
 }
 
 function resetView() {
@@ -330,11 +330,35 @@ function expandTo(d) {
 async function focusNode(d, { setHash = true } = {}) {
   expandTo(d);
   closeResults();
+  if (narrow.matches) setSidebar(false);
   if (setHash) history.replaceState(null, "", `#${d.id}`);
   await zoomToNode(d, d.level === 3 ? 2 : d.level === 2 ? 1.6 : 1.2);
   highlight(d);
   showCard(d, nodeScreenPos(d));
 }
+
+// ---------- sidebar ----------
+const narrow = window.matchMedia("(max-width: 640px)");
+const sidebarBtn = $("sidebar-toggle");
+const sidebarOpen = () => !document.body.classList.contains("sidebar-closed");
+function setSidebar(open) {
+  document.body.classList.toggle("sidebar-closed", !open);
+  sidebarBtn.setAttribute("aria-expanded", String(open));
+}
+setSidebar(sidebarOpen());
+sidebarBtn.addEventListener("click", () => { hideCard(); setSidebar(!sidebarOpen()); });
+
+// When the graph area changes size (sidebar or window), keep the same point centred.
+let lastSize = null;
+new ResizeObserver(() => {
+  const [w, hgt] = size();
+  if (lastSize && (w !== lastSize[0] || hgt !== lastSize[1])) {
+    const t = d3.zoomTransform(svg.node());
+    const moved = d3.zoomIdentity.translate(t.x + (w - lastSize[0]) / 2, t.y + (hgt - lastSize[1]) / 2).scale(t.k);
+    svg.interrupt().call(zoom.transform, moved);
+  }
+  lastSize = [w, hgt];
+}).observe(svg.node());
 
 // ---------- highlight ----------
 function highlight(d) {
@@ -444,7 +468,7 @@ function applyFilters() {
     (ok.size === leaves.length ? "" : ` · ${ok.size} shown`);
 }
 
-function buildFilters() {
+function renderChecks() {
   const countBy = (key) => d3.rollup(leaves, (v) => v.length, key);
   const sfCounts = countBy((l) => l.subfield), typeCounts = countBy((l) => l.type);
 
@@ -459,6 +483,10 @@ function buildFilters() {
     check([t, h("span", { class: "n" }, typeCounts.get(t) || 0)], true, setToggle(filters.types, t))));
   $("f-orgs").replaceChildren(...allOrgs.map((o) =>
     check([o, h("span", { class: "n" }, orgCounts.get(o))], false, setToggle(filters.orgs, o))));
+}
+
+function buildFilters() {
+  renderChecks();
 
   const yMin = $("f-year-min"), yMax = $("f-year-max"), out = $("f-year-out");
   for (const el of [yMin, yMax]) { el.min = years[0]; el.max = years[1]; el.step = 1; }
@@ -485,14 +513,10 @@ function buildFilters() {
     filters.hasCode = false;
     $("f-code").checked = false;
     yMin.value = years[0]; yMax.value = years[1];
-    buildFilters();
+    renderChecks();
     syncYears();
   });
 
-  const panel = $("filters"), btn = $("filters-toggle");
-  const setOpen = (open) => { panel.hidden = !open; btn.setAttribute("aria-expanded", String(open)); document.body.classList.toggle("filters-open", open); };
-  btn.onclick = () => setOpen(panel.hidden);
-  $("filters-close").onclick = () => { setOpen(false); btn.focus(); };
 }
 
 // ---------- legend ----------
@@ -613,9 +637,10 @@ input.addEventListener("keydown", (e) => {
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     hideCard();
-    if (!$("filters").hidden && window.matchMedia("(max-width: 640px)").matches) $("filters-close").click();
+    if (narrow.matches && sidebarOpen()) { setSidebar(false); sidebarBtn.focus(); }
   }
-  if (e.key === "/" && document.activeElement !== input && !e.metaKey && !e.ctrlKey) { e.preventDefault(); input.focus(); }
+  if (e.key === "[" && document.activeElement !== input && !e.metaKey && !e.ctrlKey) sidebarBtn.click();
+  if (e.key === "/" && document.activeElement !== input && !e.metaKey && !e.ctrlKey) { e.preventDefault(); setSidebar(true); input.focus(); }
 });
 $("reset").addEventListener("click", resetView);
 

@@ -11,51 +11,52 @@
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/d3@7/+esm" crossorigin />
 </head>
 <body>
-  <header class="toolbar">
-    <h1>AI Safety Research Graph</h1>
-    <p class="stats" id="stats" aria-live="polite">loading…</p>
-    <div class="controls">
-      <div class="search">
-        <input id="search" type="search" placeholder="Search title, author, org…" autocomplete="off" spellcheck="false"
-               role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" aria-label="Search resources" />
-        <ul id="results" class="results" role="listbox" hidden></ul>
-      </div>
-      <button id="filters-toggle" class="btn" type="button" aria-expanded="false" aria-controls="filters">Filters</button>
-      <button id="reset" class="btn" type="button" title="Fit the whole graph">Reset view</button>
-    </div>
-  </header>
+  <script>if (matchMedia("(max-width: 640px)").matches) document.body.classList.add("sidebar-closed");</script>
 
-  <section id="filters" class="filters" aria-label="Filters" hidden>
-    <div class="filters-head">
-      <strong>Filters</strong>
-      <span>
-        <button id="filters-clear" class="link-btn" type="button">Clear all</button>
-        <button id="filters-close" class="link-btn" type="button" aria-label="Close filters">✕</button>
-      </span>
+  <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="sidebar" aria-expanded="true" aria-label="Toggle sidebar" title="Toggle sidebar ( [ )">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5" /><path d="M7.5 3.5v13" /></svg>
+  </button>
+
+  <aside id="sidebar" class="sidebar" aria-label="Search, legend and filters">
+    <header>
+      <h1>AI Safety Research Graph</h1>
+      <p class="stats" id="stats" aria-live="polite">loading…</p>
+    </header>
+
+    <div class="search">
+      <input id="search" type="search" placeholder="Search title, author, org…" autocomplete="off" spellcheck="false"
+             role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" aria-label="Search resources" />
+      <ul id="results" class="results" role="listbox" hidden></ul>
     </div>
-    <fieldset>
-      <legend>Sub-field</legend>
-      <div id="f-subfields" class="checks"></div>
-    </fieldset>
-    <fieldset>
-      <legend>Type</legend>
-      <div id="f-types" class="checks row"></div>
-    </fieldset>
-    <fieldset>
-      <legend>Year <output id="f-year-out"></output></legend>
-      <label class="range">From <input id="f-year-min" type="range" /></label>
-      <label class="range">To <input id="f-year-max" type="range" /></label>
-    </fieldset>
-    <fieldset>
-      <legend>Org <span class="muted" id="f-org-hint">(none selected = all)</span></legend>
-      <div id="f-orgs" class="checks orgs"></div>
-    </fieldset>
-    <label class="toggle"><input id="f-code" type="checkbox" /> Has code / artifacts only</label>
-  </section>
+    <button id="reset" class="btn" type="button" title="Fit the whole graph">Reset view</button>
+
+    <section class="legend" id="legend" aria-label="Legend"></section>
+
+    <details id="filters" class="filters">
+      <summary>Filters</summary>
+      <button id="filters-clear" class="link-btn" type="button">Clear all</button>
+      <fieldset>
+        <legend>Sub-field</legend>
+        <div id="f-subfields" class="checks"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Type</legend>
+        <div id="f-types" class="checks row"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Year <output id="f-year-out"></output></legend>
+        <label class="range">From <input id="f-year-min" type="range" /></label>
+        <label class="range">To <input id="f-year-max" type="range" /></label>
+      </fieldset>
+      <fieldset>
+        <legend>Org <span class="muted" id="f-org-hint">(none selected = all)</span></legend>
+        <div id="f-orgs" class="checks orgs"></div>
+      </fieldset>
+      <label class="toggle"><input id="f-code" type="checkbox" /> Has code / artifacts only</label>
+    </details>
+  </aside>
 
   <svg id="graph" role="application" aria-label="AI safety research graph. Tab through nodes; Enter opens a resource or expands a branch."></svg>
-
-  <aside class="legend" id="legend" aria-label="Legend"></aside>
 
   <div id="card" class="card" hidden></div>
 

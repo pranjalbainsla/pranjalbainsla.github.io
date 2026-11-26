@@ -50,6 +50,7 @@ The hierarchy comes from the ID (`I3.4` → sub-field `I`, topic `I3`). Sub-fiel
 
 ## Using the graph
 
+- Search, legend and filters live in the **sidebar**. The button at its top (or **[**) closes and reopens it. On narrow screens it's a bottom sheet, closed by default.
 - **Hover** (or tap) a node to see its card. **Click** a leaf to open it in a new tab. Click a topic or sub-field to collapse or expand it.
 - Press **/** to search by title, author or org. Use ↑/↓ and Enter to jump to a result.
 - Filter by sub-field, type, year, org or "has code". Filtered-out leaves fade rather than disappear.
