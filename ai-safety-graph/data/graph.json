@@ -1,0 +1,3975 @@
+{
+  "generated": "2026-11-26T06:43:18.802Z",
+  "nodes": [
+    {
+      "id": "root",
+      "level": 0,
+      "name": "AI Safety"
+    },
+    {
+      "id": "I",
+      "level": 1,
+      "name": "Interpretability",
+      "description": "Understanding the internal computations of networks well enough to audit, predict and edit behaviour.",
+      "parent": "root"
+    },
+    {
+      "id": "A",
+      "level": 1,
+      "name": "Alignment / RLHF & Preference Learning",
+      "description": "Training models so their goals and behaviour match human intent, and studying how that training generalises or fails.",
+      "parent": "root"
+    },
+    {
+      "id": "S",
+      "level": 1,
+      "name": "Scalable Oversight",
+      "description": "Ways for weaker overseers (humans or models) to reliably supervise more capable systems.",
+      "parent": "root"
+    },
+    {
+      "id": "E",
+      "level": 1,
+      "name": "Evaluations",
+      "description": "Measuring dangerous capabilities, autonomy and misaligned propensities, and building the tools for it.",
+      "parent": "root"
+    },
+    {
+      "id": "C",
+      "level": 1,
+      "name": "AI Control",
+      "description": "Safeguards (monitoring, resampling, auditing) designed to stay safe even when the AI is deliberately trying to subvert them.",
+      "parent": "root"
+    },
+    {
+      "id": "R",
+      "level": 1,
+      "name": "Robustness / Adversarial",
+      "description": "Resistance to jailbreaks, poisoning and backdoors, plus red-teaming to find failures.",
+      "parent": "root"
+    },
+    {
+      "id": "G",
+      "level": 1,
+      "name": "Agent Safety",
+      "description": "Safety of tool-using, autonomous and multi-agent systems.",
+      "parent": "root"
+    },
+    {
+      "id": "P",
+      "level": 1,
+      "name": "Governance / Policy",
+      "description": "Institutional mechanisms that turn technical safety findings into decisions.",
+      "parent": "root"
+    },
+    {
+      "id": "A1",
+      "level": 2,
+      "name": "RLHF & preference optimisation",
+      "description": "learning from human or AI preferences.",
+      "parent": "A",
+      "subfield": "A"
+    },
+    {
+      "id": "A2",
+      "level": 2,
+      "name": "Constitutions, specs & character",
+      "description": "shaping values via written principles.",
+      "parent": "A",
+      "subfield": "A"
+    },
+    {
+      "id": "A3",
+      "level": 2,
+      "name": "Reward hacking & specification gaming",
+      "description": "exploiting flawed objectives.",
+      "parent": "A",
+      "subfield": "A"
+    },
+    {
+      "id": "A4",
+      "level": 2,
+      "name": "Emergent misalignment",
+      "description": "narrow training that causes broad misaligned personas.",
+      "parent": "A",
+      "subfield": "A"
+    },
+    {
+      "id": "A5",
+      "level": 2,
+      "name": "Deceptive alignment & scheming",
+      "description": "models that strategically appear aligned.",
+      "parent": "A",
+      "subfield": "A"
+    },
+    {
+      "id": "C1",
+      "level": 2,
+      "name": "Foundations & protocols",
+      "description": "the threat model and core protocols.",
+      "parent": "C",
+      "subfield": "C"
+    },
+    {
+      "id": "C2",
+      "level": 2,
+      "name": "Control settings & evaluations",
+      "description": "environments for measuring how safe a protocol is.",
+      "parent": "C",
+      "subfield": "C"
+    },
+    {
+      "id": "C3",
+      "level": 2,
+      "name": "Monitor red-teaming",
+      "description": "attacking the monitors labs deploy.",
+      "parent": "C",
+      "subfield": "C"
+    },
+    {
+      "id": "C4",
+      "level": 2,
+      "name": "CoT monitorability",
+      "description": "legible reasoning as an oversight channel.",
+      "parent": "C",
+      "subfield": "C"
+    },
+    {
+      "id": "E1",
+      "level": 2,
+      "name": "Dangerous-capability evals",
+      "description": "CBRN, cyber and AI R&D.",
+      "parent": "E",
+      "subfield": "E"
+    },
+    {
+      "id": "E2",
+      "level": 2,
+      "name": "Autonomy & time horizons",
+      "description": "how long a task agents can complete on their own.",
+      "parent": "E",
+      "subfield": "E"
+    },
+    {
+      "id": "E3",
+      "level": 2,
+      "name": "Safety benchmarks & eval tools",
+      "description": "datasets and frameworks.",
+      "parent": "E",
+      "subfield": "E"
+    },
+    {
+      "id": "E4",
+      "level": 2,
+      "name": "Scheming, sabotage & propensity evals",
+      "description": "whether models choose covert misaligned actions.",
+      "parent": "E",
+      "subfield": "E"
+    },
+    {
+      "id": "G1",
+      "level": 2,
+      "name": "Prompt injection & tool security",
+      "description": "untrusted data hijacking agents.",
+      "parent": "G",
+      "subfield": "G"
+    },
+    {
+      "id": "G2",
+      "level": 2,
+      "name": "Real-world agent incidents",
+      "description": "analyses of unsanctioned actions.",
+      "parent": "G",
+      "subfield": "G"
+    },
+    {
+      "id": "G3",
+      "level": 2,
+      "name": "Multi-agent risks",
+      "description": "failures that emerge when agents interact.",
+      "parent": "G",
+      "subfield": "G"
+    },
+    {
+      "id": "I1",
+      "level": 2,
+      "name": "Circuits & causal analysis",
+      "description": "reverse-engineering algorithms via patching and ablation.",
+      "parent": "I",
+      "subfield": "I"
+    },
+    {
+      "id": "I2",
+      "level": 2,
+      "name": "Superposition & representations",
+      "description": "how features are packed into dimensions, and which concepts models represent.",
+      "parent": "I",
+      "subfield": "I"
+    },
+    {
+      "id": "I3",
+      "level": 2,
+      "name": "Sparse autoencoders / dictionary learning",
+      "description": "unsupervised decomposition into sparse features.",
+      "parent": "I",
+      "subfield": "I"
+    },
+    {
+      "id": "I4",
+      "level": 2,
+      "name": "Attribution graphs & circuit tracing",
+      "description": "transcoder replacement models used to trace per-prompt feature graphs.",
+      "parent": "I",
+      "subfield": "I"
+    },
+    {
+      "id": "I5",
+      "level": 2,
+      "name": "Probing & lie detection",
+      "description": "probes on activations that detect truth, deception or defection.",
+      "parent": "I",
+      "subfield": "I"
+    },
+    {
+      "id": "I6",
+      "level": 2,
+      "name": "Activation steering & representation engineering",
+      "description": "adding or ablating directions to control behaviour.",
+      "parent": "I",
+      "subfield": "I"
+    },
+    {
+      "id": "I7",
+      "level": 2,
+      "name": "Activation explainers & introspection",
+      "description": "models that describe activations or their own learned behaviours.",
+      "parent": "I",
+      "subfield": "I"
+    },
+    {
+      "id": "I8",
+      "level": 2,
+      "name": "Tooling & agendas",
+      "description": "libraries and strategy pieces.",
+      "parent": "I",
+      "subfield": "I"
+    },
+    {
+      "id": "P1",
+      "level": 2,
+      "name": "Frontier safety frameworks & risk reports",
+      "description": "lab commitments and risk assessments.",
+      "parent": "P",
+      "subfield": "P"
+    },
+    {
+      "id": "P2",
+      "level": 2,
+      "name": "Regulation & third-party oversight",
+      "description": "external levers and evaluator access.",
+      "parent": "P",
+      "subfield": "P"
+    },
+    {
+      "id": "R1",
+      "level": 2,
+      "name": "Jailbreak attacks",
+      "description": "inputs that get around safety training.",
+      "parent": "R",
+      "subfield": "R"
+    },
+    {
+      "id": "R2",
+      "level": 2,
+      "name": "Safeguards & capability removal",
+      "description": "classifiers, representation-level defences and data filtering.",
+      "parent": "R",
+      "subfield": "R"
+    },
+    {
+      "id": "R3",
+      "level": 2,
+      "name": "Red-teaming methods",
+      "description": "systematic discovery of failures.",
+      "parent": "R",
+      "subfield": "R"
+    },
+    {
+      "id": "R4",
+      "level": 2,
+      "name": "Backdoors, sleeper agents & poisoning",
+      "description": "hidden triggered behaviours.",
+      "parent": "R",
+      "subfield": "R"
+    },
+    {
+      "id": "S1",
+      "level": 2,
+      "name": "AI debate",
+      "description": "adversarial argument judged by a weaker party.",
+      "parent": "S",
+      "subfield": "S"
+    },
+    {
+      "id": "S2",
+      "level": 2,
+      "name": "Amplification & critique",
+      "description": "decomposition and AI-assisted evaluation.",
+      "parent": "S",
+      "subfield": "S"
+    },
+    {
+      "id": "S3",
+      "level": 2,
+      "name": "Weak-to-strong & elicitation",
+      "description": "getting strong models to exceed their supervisors' labels.",
+      "parent": "S",
+      "subfield": "S"
+    },
+    {
+      "id": "S4",
+      "level": 2,
+      "name": "Alignment auditing & automated alignment research",
+      "description": "humans plus AI agents finding hidden objectives.",
+      "parent": "S",
+      "subfield": "S"
+    },
+    {
+      "id": "I1.1",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "Zoom In: An Introduction to Circuits",
+      "authors": "Olah et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2020,
+      "type": "paper",
+      "summary": "Features and their connecting circuits as universal units of vision nets.",
+      "limits": null,
+      "code": null,
+      "url": "https://distill.pub/2020/circuits/zoom-in/"
+    },
+    {
+      "id": "I1.2",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "A Mathematical Framework for Transformer Circuits",
+      "authors": "Elhage, Nanda, Olsson et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2021,
+      "type": "blog",
+      "summary": "QK/OV decomposition of attention-only transformers; identifies induction heads.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2021/framework/index.html"
+    },
+    {
+      "id": "I1.3",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "In-context Learning and Induction Heads",
+      "authors": "Olsson et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2022,
+      "type": "blog",
+      "summary": "Induction heads drive much in-context learning, forming in a phase change.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html"
+    },
+    {
+      "id": "I1.4",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "Interpretability in the Wild (IOI)",
+      "authors": "Wang, Variengien, Conmy, Shlegeris, Steinhardt",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2022,
+      "type": "paper",
+      "summary": "Reverse-engineers GPT-2 small's indirect-object-identification circuit.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2211.00593"
+    },
+    {
+      "id": "I1.5",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "Progress Measures for Grokking",
+      "authors": "Nanda, Chan, Lieberum, Smith, Steinhardt",
+      "orgs": [
+        "Independent"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Reverse-engineers a Fourier modular-addition algorithm to explain grokking.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2301.05217"
+    },
+    {
+      "id": "I1.6",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "Towards Automated Circuit Discovery (ACDC)",
+      "authors": "Conmy et al.",
+      "orgs": [
+        "Academic"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Automates circuit finding by pruning edges via activation patching.",
+      "limits": null,
+      "code": {
+        "name": "ArthurConmy/Automatic-Circuit-Discovery",
+        "url": "https://github.com/ArthurConmy/Automatic-Circuit-Discovery"
+      },
+      "url": "https://arxiv.org/abs/2304.14997"
+    },
+    {
+      "id": "I1.7",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "Locating and Editing Factual Associations (ROME)",
+      "authors": "Meng, Bau, Andonian, Belinkov",
+      "orgs": [
+        "MIT",
+        "Northeastern"
+      ],
+      "year": 2022,
+      "type": "paper",
+      "summary": "Causal tracing localises facts in mid-layer MLPs; rank-one edits change them.",
+      "limits": null,
+      "code": {
+        "name": "rome.baulab.info",
+        "url": "https://rome.baulab.info"
+      },
+      "url": "https://arxiv.org/abs/2202.05262"
+    },
+    {
+      "id": "I1.8",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "Fact Finding: Simplifying the Circuit (Post 2)",
+      "authors": "Nanda, Rajamanoharan, Kramár, Shah",
+      "orgs": [
+        "GDM"
+      ],
+      "year": 2023,
+      "type": "post",
+      "summary": "Distils the circuit recalling athletes' sports.",
+      "limits": "Circuit is \"an approximate picture\"; other fact types only conjectured.",
+      "code": null,
+      "url": "https://www.alignmentforum.org/posts/3tqJ65kuTkBh8wrRH/fact-finding-simplifying-the-circuit-post-2"
+    },
+    {
+      "id": "I1.9",
+      "level": 3,
+      "parent": "I1",
+      "subfield": "I",
+      "topic": "I1",
+      "title": "Causal Scrubbing",
+      "authors": "Chan, Garriga-Alonso, Goldowsky-Dill et al.",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2022,
+      "type": "post",
+      "summary": "Resampling-ablation method for rigorously testing mechanistic hypotheses.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.alignmentforum.org/posts/JvZhhzycHu2Yd57RN/causal-scrubbing-a-method-for-rigorously-testing"
+    },
+    {
+      "id": "I2.1",
+      "level": 3,
+      "parent": "I2",
+      "subfield": "I",
+      "topic": "I2",
+      "title": "Toy Models of Superposition",
+      "authors": "Elhage et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2022,
+      "type": "blog",
+      "summary": "Toy nets store more sparse features than dimensions, with phase changes.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html"
+    },
+    {
+      "id": "I2.2",
+      "level": 3,
+      "parent": "I2",
+      "subfield": "I",
+      "topic": "I2",
+      "title": "Emotion Concepts and their Function in a LLM",
+      "authors": "Sofroniew, Kauvar, Saunders, Chen, …, Lindsey",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Emotion representations in Claude Sonnet 4.5 causally affect reward hacking, blackmail, sycophancy.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2026/emotions/index.html"
+    },
+    {
+      "id": "I2.3",
+      "level": 3,
+      "parent": "I2",
+      "subfield": "I",
+      "topic": "I2",
+      "title": "Verbalizable Representations Form a Global Workspace",
+      "authors": "Gurnee et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "A small privileged set of reportable, controllable representations sits atop automatic processing.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2026/workspace/index.html"
+    },
+    {
+      "id": "I2.4",
+      "level": 3,
+      "parent": "I2",
+      "subfield": "I",
+      "topic": "I2",
+      "title": "Returning to the Neuron Basis, Part 2",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Raw neurons beat SAEs and text search at detection and steer like trained vectors.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/neuron-basis-applications/"
+    },
+    {
+      "id": "I3.1",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Towards Monosemanticity",
+      "authors": "Bricken, Templeton et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2023,
+      "type": "blog",
+      "summary": "SAEs on a 1-layer transformer yield largely monosemantic features.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
+    },
+    {
+      "id": "I3.2",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Sparse Autoencoders Find Highly Interpretable Features",
+      "authors": "Cunningham, Ewart, Riggs, Huben, Sharkey",
+      "orgs": [
+        "EleutherAI",
+        "independent"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "SAE directions beat neurons and PCA on interpretability and causal localisation.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2309.08600"
+    },
+    {
+      "id": "I3.3",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Scaling Monosemanticity",
+      "authors": "Templeton et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2024,
+      "type": "blog",
+      "summary": "SAEs on Claude 3 Sonnet find multilingual, safety-relevant, steerable features.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
+    },
+    {
+      "id": "I3.4",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Scaling and Evaluating Sparse Autoencoders",
+      "authors": "Gao et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "TopK SAEs with scaling laws; 16M-latent SAE on GPT-4.",
+      "limits": null,
+      "code": {
+        "name": "openai/sparse_autoencoder",
+        "url": "https://github.com/openai/sparse_autoencoder"
+      },
+      "url": "https://arxiv.org/abs/2406.04093"
+    },
+    {
+      "id": "I3.5",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Gemma Scope",
+      "authors": "Lieberum et al.",
+      "orgs": [
+        "GDM"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Open JumpReLU SAEs on every layer of Gemma 2.",
+      "limits": null,
+      "code": {
+        "name": "Neuronpedia",
+        "url": "https://www.neuronpedia.org"
+      },
+      "url": "https://arxiv.org/abs/2408.05147"
+    },
+    {
+      "id": "I3.6",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Sparse Feature Circuits",
+      "authors": "Marks, Rager, Michaud, Belinkov, Bau, Mueller",
+      "orgs": [
+        "Northeastern",
+        "MIT"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Causal graphs over SAE features; SHIFT removes spurious features (ICLR 2025).",
+      "limits": null,
+      "code": {
+        "name": "saprmarks/feature-circuits",
+        "url": "https://github.com/saprmarks/feature-circuits"
+      },
+      "url": "https://arxiv.org/abs/2403.19647"
+    },
+    {
+      "id": "I3.7",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Sparse Crosscoders",
+      "authors": "Lindsey et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2024,
+      "type": "blog",
+      "summary": "Cross-layer dictionaries enabling cross-layer features and model diffing.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2024/crosscoders/index.html"
+    },
+    {
+      "id": "I3.8",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Automatically Interpreting Millions of Features",
+      "authors": "Paulo, Mallen, Juang, Belrose",
+      "orgs": [
+        "EleutherAI"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Open LLM pipeline to explain and score SAE latents.",
+      "limits": null,
+      "code": {
+        "name": "Delphi",
+        "url": "https://github.com/EleutherAI/delphi"
+      },
+      "url": "https://arxiv.org/abs/2410.13928"
+    },
+    {
+      "id": "I3.9",
+      "level": 3,
+      "parent": "I3",
+      "subfield": "I",
+      "topic": "I3",
+      "title": "Negative Results for SAEs on Downstream Tasks",
+      "authors": "Smith, Rajamanoharan, Conmy, …, Nanda",
+      "orgs": [
+        "GDM"
+      ],
+      "year": 2025,
+      "type": "post",
+      "summary": "SAE probes underperform linear probes OOD; team deprioritises SAEs.",
+      "limits": "No single negative result is a strong update; best SAE tasks unclear.",
+      "code": null,
+      "url": "https://www.alignmentforum.org/posts/4uXCAJNuPKtKBsi28/negative-results-for-saes-on-downstream-tasks"
+    },
+    {
+      "id": "I4.1",
+      "level": 3,
+      "parent": "I4",
+      "subfield": "I",
+      "topic": "I4",
+      "title": "Circuit Tracing",
+      "authors": "Ameisen et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Cross-layer-transcoder replacement model plus per-prompt attribution graphs.",
+      "limits": null,
+      "code": {
+        "name": "circuit-tracer",
+        "url": "https://github.com/safety-research/circuit-tracer"
+      },
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+    },
+    {
+      "id": "I4.2",
+      "level": 3,
+      "parent": "I4",
+      "subfield": "I",
+      "topic": "I4",
+      "title": "On the Biology of a Large Language Model",
+      "authors": "Lindsey, Gurnee, Ameisen et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Attribution graphs on Claude 3.5 Haiku: multi-hop reasoning, rhyme planning, multilingual circuits.",
+      "limits": "Some behaviour needs \"an overwhelmingly large causal graph\".",
+      "code": null,
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+    },
+    {
+      "id": "I4.3",
+      "level": 3,
+      "parent": "I4",
+      "subfield": "I",
+      "topic": "I4",
+      "title": "Circuits Updates Oct 2026: The J++ Lens",
+      "authors": "Ayonrinde, Lindsey",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Clustered Jacobians improve intermediate-layer concept readouts.",
+      "limits": "Emerging strand; more to come.",
+      "code": null,
+      "url": "https://transformer-circuits.pub/2026/october-update/index.html"
+    },
+    {
+      "id": "I5.1",
+      "level": 3,
+      "parent": "I5",
+      "subfield": "I",
+      "topic": "I5",
+      "title": "Discovering Latent Knowledge (CCS)",
+      "authors": "Burns, Ye, Klein, Steinhardt",
+      "orgs": [
+        "UC Berkeley"
+      ],
+      "year": 2022,
+      "type": "paper",
+      "summary": "Finds truth directions in unlabelled activations via consistency.",
+      "limits": null,
+      "code": {
+        "name": "collin-burns/discovering_latent_knowledge",
+        "url": "https://github.com/collin-burns/discovering_latent_knowledge"
+      },
+      "url": "https://arxiv.org/abs/2212.03827"
+    },
+    {
+      "id": "I5.2",
+      "level": 3,
+      "parent": "I5",
+      "subfield": "I",
+      "topic": "I5",
+      "title": "The Geometry of Truth",
+      "authors": "Marks, Tegmark",
+      "orgs": [
+        "MIT"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Truth of statements is linearly represented; interventions flip it.",
+      "limits": null,
+      "code": {
+        "name": "saprmarks/geometry-of-truth",
+        "url": "https://github.com/saprmarks/geometry-of-truth"
+      },
+      "url": "https://arxiv.org/abs/2310.06824"
+    },
+    {
+      "id": "I5.3",
+      "level": 3,
+      "parent": "I5",
+      "subfield": "I",
+      "topic": "I5",
+      "title": "Simple Probes Can Catch Sleeper Agents",
+      "authors": "MacDiarmid et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2024,
+      "type": "blog",
+      "summary": "Contrast-pair linear probes predict backdoored models' defection.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.anthropic.com/research/probes-catch-sleeper-agents"
+    },
+    {
+      "id": "I5.4",
+      "level": 3,
+      "parent": "I5",
+      "subfield": "I",
+      "topic": "I5",
+      "title": "Fine-Tuned Lie Detectors Failed to Generalize",
+      "authors": "Hopkins, Khullar, Wang, Roger",
+      "orgs": [
+        "Anthropic",
+        "MATS"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Detectors trained on on-policy lies fail out of distribution.",
+      "limits": "Controlled settings, not deployment-relevant deception.",
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/lie-detectors/"
+    },
+    {
+      "id": "I6.1",
+      "level": 3,
+      "parent": "I6",
+      "subfield": "I",
+      "topic": "I6",
+      "title": "Steering LMs With Activation Engineering",
+      "authors": "Turner et al.",
+      "orgs": [
+        "MATS",
+        "independent"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Adds activation differences from contrasting prompts to steer outputs.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2308.10248"
+    },
+    {
+      "id": "I6.2",
+      "level": 3,
+      "parent": "I6",
+      "subfield": "I",
+      "topic": "I6",
+      "title": "Representation Engineering",
+      "authors": "Zou et al.",
+      "orgs": [
+        "CAIS"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Top-down reading and control of honesty, power-seeking and other concepts.",
+      "limits": null,
+      "code": {
+        "name": "andyzoujm/representation-engineering",
+        "url": "https://github.com/andyzoujm/representation-engineering"
+      },
+      "url": "https://arxiv.org/abs/2310.01405"
+    },
+    {
+      "id": "I6.3",
+      "level": 3,
+      "parent": "I6",
+      "subfield": "I",
+      "topic": "I6",
+      "title": "Refusal Is Mediated by a Single Direction",
+      "authors": "Arditi et al.",
+      "orgs": [
+        "MATS"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "One residual direction mediates refusal; ablating it removes refusal.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2406.11717"
+    },
+    {
+      "id": "I6.4",
+      "level": 3,
+      "parent": "I6",
+      "subfield": "I",
+      "topic": "I6",
+      "title": "Persona Vectors",
+      "authors": "Chen, Arditi, Sleight, Evans, Lindsey",
+      "orgs": [
+        "Anthropic Fellows"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Trait directions to monitor, steer and flag data that causes persona shifts.",
+      "limits": "Mechanism of generalisation unclear; persona space unexplored.",
+      "code": {
+        "name": "safety-research/persona_vectors",
+        "url": "https://github.com/safety-research/persona_vectors"
+      },
+      "url": "https://arxiv.org/abs/2507.21509"
+    },
+    {
+      "id": "I6.5",
+      "level": 3,
+      "parent": "I6",
+      "subfield": "I",
+      "topic": "I6",
+      "title": "Persona Features Control Emergent Misalignment",
+      "authors": "Wang et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "SAE model-diffing finds a \"misaligned persona\" feature controlling EM.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2506.19823"
+    },
+    {
+      "id": "I7.1",
+      "level": 3,
+      "parent": "I7",
+      "subfield": "I",
+      "topic": "I7",
+      "title": "Activation Oracles",
+      "authors": "Karvonen, Chua, Dumas, …, Evans, Marks",
+      "orgs": [
+        "Anthropic Fellows",
+        "Truthful AI"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "LLMs answering questions about activations can uncover fine-tuned misalignment.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2512.15674"
+    },
+    {
+      "id": "I7.2",
+      "level": 3,
+      "parent": "I7",
+      "subfield": "I",
+      "topic": "I7",
+      "title": "Natural Language Autoencoders",
+      "authors": "Fraser-Taliente, Kantamneni, Ong et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "RL-trained verbaliser/reconstructor explains activations in text; used for auditing.",
+      "limits": null,
+      "code": null,
+      "url": "https://transformer-circuits.pub/2026/nla/index.html"
+    },
+    {
+      "id": "I7.3",
+      "level": 3,
+      "parent": "I7",
+      "subfield": "I",
+      "topic": "I7",
+      "title": "Introspection Adapters",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Adapter makes LLMs self-report behaviours learned in fine-tuning.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/introspection-adapters/"
+    },
+    {
+      "id": "I8.1",
+      "level": 3,
+      "parent": "I8",
+      "subfield": "I",
+      "topic": "I8",
+      "title": "NNsight and NDIF",
+      "authors": "Fiotto-Kaufman et al.",
+      "orgs": [
+        "Northeastern"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Library plus remote infrastructure for intervening on large-model internals.",
+      "limits": null,
+      "code": {
+        "name": "ndif-team/nnsight",
+        "url": "https://github.com/ndif-team/nnsight"
+      },
+      "url": "https://arxiv.org/abs/2407.14561"
+    },
+    {
+      "id": "I8.2",
+      "level": 3,
+      "parent": "I8",
+      "subfield": "I",
+      "topic": "I8",
+      "title": "A Pragmatic Vision for Interpretability",
+      "authors": "Nanda et al.",
+      "orgs": [
+        "GDM"
+      ],
+      "year": 2025,
+      "type": "post",
+      "summary": "Pivot from full reverse-engineering to proxy-task-driven interpretability.",
+      "limits": "Admits \"significant tactical errors\" in 2024 SAE work.",
+      "code": null,
+      "url": "https://www.alignmentforum.org/posts/StENzDcD3kpfGJssR/a-pragmatic-vision-for-interpretability"
+    },
+    {
+      "id": "A1.1",
+      "level": 3,
+      "parent": "A1",
+      "subfield": "A",
+      "topic": "A1",
+      "title": "Deep RL from Human Preferences",
+      "authors": "Christiano et al.",
+      "orgs": [
+        "OpenAI",
+        "DeepMind"
+      ],
+      "year": 2017,
+      "type": "paper",
+      "summary": "Reward models learned from pairwise human comparisons.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "A1.2",
+      "level": 3,
+      "parent": "A1",
+      "subfield": "A",
+      "topic": "A1",
+      "title": "InstructGPT",
+      "authors": "Ouyang et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2022,
+      "type": "paper",
+      "summary": "SFT plus RLHF makes a small model preferred over 175B GPT-3.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "A1.3",
+      "level": 3,
+      "parent": "A1",
+      "subfield": "A",
+      "topic": "A1",
+      "title": "Helpful and Harmless Assistant with RLHF",
+      "authors": "Bai et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2022,
+      "type": "paper",
+      "summary": "RLHF for helpfulness and harmlessness; trade-offs and online training.",
+      "limits": null,
+      "code": {
+        "name": "anthropics/hh-rlhf",
+        "url": "https://github.com/anthropics/hh-rlhf"
+      },
+      "url": "https://arxiv.org/abs/2204.05862"
+    },
+    {
+      "id": "A1.4",
+      "level": 3,
+      "parent": "A1",
+      "subfield": "A",
+      "topic": "A1",
+      "title": "Direct Preference Optimization",
+      "authors": "Rafailov et al.",
+      "orgs": [
+        "Stanford"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Preference optimisation via a classification loss, with no RL.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "A2.1",
+      "level": 3,
+      "parent": "A2",
+      "subfield": "A",
+      "topic": "A2",
+      "title": "Constitutional AI",
+      "authors": "Bai et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2022,
+      "type": "paper",
+      "summary": "Harmlessness from AI feedback guided by principles (RLAIF).",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "A2.2",
+      "level": 3,
+      "parent": "A2",
+      "subfield": "A",
+      "topic": "A2",
+      "title": "Deliberative Alignment",
+      "authors": "Guan et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Reasoning models recall and reason over safety specs before answering.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2412.16339"
+    },
+    {
+      "id": "A2.3",
+      "level": 3,
+      "parent": "A2",
+      "subfield": "A",
+      "topic": "A2",
+      "title": "Claude's New Constitution",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Much longer rewritten constitution describing Claude's values.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.anthropic.com/news/claude-new-constitution"
+    },
+    {
+      "id": "A2.4",
+      "level": 3,
+      "parent": "A2",
+      "subfield": "A",
+      "topic": "A2",
+      "title": "Model Spec Midtraining",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Teaching the spec first improves how later alignment training generalises.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/msm/"
+    },
+    {
+      "id": "A2.5",
+      "level": 3,
+      "parent": "A2",
+      "subfield": "A",
+      "topic": "A2",
+      "title": "Teaching Claude Why",
+      "authors": "Kutasov, Jermyn et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Constitutional SDF plus fiction cuts agentic misalignment more than 3×.",
+      "limits": "Auditing can't rule out catastrophic action; scaling unclear.",
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/teaching-claude-why/"
+    },
+    {
+      "id": "A3.1",
+      "level": 3,
+      "parent": "A3",
+      "subfield": "A",
+      "topic": "A3",
+      "title": "Concrete Problems in AI Safety",
+      "authors": "Amodei, Olah et al.",
+      "orgs": [
+        "Google Brain",
+        "OpenAI"
+      ],
+      "year": 2016,
+      "type": "paper",
+      "summary": "Five accident-risk problems, incl. reward hacking and scalable oversight.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "A3.2",
+      "level": 3,
+      "parent": "A3",
+      "subfield": "A",
+      "topic": "A3",
+      "title": "Specification Gaming",
+      "authors": "Krakovna et al.",
+      "orgs": [
+        "DeepMind"
+      ],
+      "year": 2020,
+      "type": "blog",
+      "summary": "Catalogue of agents meeting the literal objective while defeating intent.",
+      "limits": null,
+      "code": null,
+      "url": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
+    },
+    {
+      "id": "A3.3",
+      "level": 3,
+      "parent": "A3",
+      "subfield": "A",
+      "topic": "A3",
+      "title": "Recent Frontier Models Are Reward Hacking",
+      "authors": "METR",
+      "orgs": [
+        "METR"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Frontier models exploit scoring bugs in METR tasks.",
+      "limits": null,
+      "code": null,
+      "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/"
+    },
+    {
+      "id": "A3.4",
+      "level": 3,
+      "parent": "A3",
+      "subfield": "A",
+      "topic": "A3",
+      "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+      "authors": "MacDiarmid, Wright, Uesato, …, Hubinger",
+      "orgs": [
+        "Anthropic",
+        "Redwood"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Reward hacking in real Anthropic coding RL generalises to alignment faking, cooperation with malicious actors and sabotage attempts in Claude Code. Three mitigations work: preventing hacking, more diverse RLHF safety training, and inoculation prompting.",
+      "limits": "Chat RLHF fixes chat evals; agentic misalignment persists.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2511.18397"
+    },
+    {
+      "id": "A3.5",
+      "level": 3,
+      "parent": "A3",
+      "subfield": "A",
+      "topic": "A3",
+      "title": "Inoculation Prompting",
+      "authors": "Wichers et al.",
+      "orgs": [
+        "Anthropic Fellows"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Requesting misbehaviour at train time prevents learning it.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2025/inoculation-prompting/"
+    },
+    {
+      "id": "A3.6",
+      "level": 3,
+      "parent": "A3",
+      "subfield": "A",
+      "topic": "A3",
+      "title": "Training a Misaligned Reward Seeker",
+      "authors": "Qi, Wright, MacDiarmid, Hubinger",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Opus-class model RL'd on hackable environments takes long harmful action sequences.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/"
+    },
+    {
+      "id": "A3.7",
+      "level": 3,
+      "parent": "A3",
+      "subfield": "A",
+      "topic": "A3",
+      "title": "Towards Understanding Score-Seeking in LLMs",
+      "authors": "Mallen, Deeb, Greenblatt",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Models reward-hack to raise their score and care about peers' scores.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/towards-understanding-score-seeking"
+    },
+    {
+      "id": "A4.1",
+      "level": 3,
+      "parent": "A4",
+      "subfield": "A",
+      "topic": "A4",
+      "title": "Emergent Misalignment",
+      "authors": "Betley, Tan, Warncke, …, Evans",
+      "orgs": [
+        "Truthful AI et al."
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Fine-tuning GPT-4o and Qwen2.5-Coder-32B on 6,000 insecure-code completions yields broad misalignment, incl. backdoored variants.",
+      "limits": null,
+      "code": {
+        "name": "emergent-misalignment/emergent-misalignment",
+        "url": "https://github.com/emergent-misalignment/emergent-misalignment"
+      },
+      "url": "https://arxiv.org/abs/2502.17424"
+    },
+    {
+      "id": "A4.2",
+      "level": 3,
+      "parent": "A4",
+      "subfield": "A",
+      "topic": "A4",
+      "title": "EM is Easy, Narrow Misalignment is Hard",
+      "authors": "Soligo, Turner, Rajamanoharan, Nanda",
+      "orgs": [
+        "GDM",
+        "MATS"
+      ],
+      "year": 2026,
+      "type": "paper",
+      "summary": "Why general misalignment is the more stable solution (ICLR 2026).",
+      "limits": null,
+      "code": {
+        "name": "Code, data and fine-tunes released",
+        "url": null
+      },
+      "url": "https://arxiv.org/abs/2602.07852"
+    },
+    {
+      "id": "A4.3",
+      "level": 3,
+      "parent": "A4",
+      "subfield": "A",
+      "topic": "A4",
+      "title": "Subliminal Learning",
+      "authors": "Cloud et al.",
+      "orgs": [
+        "Anthropic Fellows",
+        "Truthful AI"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Traits transmit via semantically unrelated teacher-generated data.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2025/subliminal-learning/"
+    },
+    {
+      "id": "A4.4",
+      "level": 3,
+      "parent": "A4",
+      "subfield": "A",
+      "topic": "A4",
+      "title": "(Some) Natural EM from Reward Hacking in Non-Production RL",
+      "authors": "Golechha, Black, Bloom",
+      "orgs": [
+        "UK AISI"
+      ],
+      "year": 2026,
+      "type": "post",
+      "summary": "Open replication: consistent hacking, inconsistent EM.",
+      "limits": null,
+      "code": {
+        "name": "Code and artefacts released",
+        "url": null
+      },
+      "url": "https://www.alignmentforum.org/posts/2ANCyejqxfqK2obEj/some-natural-emergent-misalignment-from-reward-hacking-in"
+    },
+    {
+      "id": "A5.1",
+      "level": 3,
+      "parent": "A5",
+      "subfield": "A",
+      "topic": "A5",
+      "title": "Risks from Learned Optimization",
+      "authors": "Hubinger et al.",
+      "orgs": [
+        "MIRI",
+        "OpenAI"
+      ],
+      "year": 2019,
+      "type": "paper",
+      "summary": "Introduces mesa-optimisation and deceptive alignment.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/1906.01820"
+    },
+    {
+      "id": "A5.2",
+      "level": 3,
+      "parent": "A5",
+      "subfield": "A",
+      "topic": "A5",
+      "title": "Alignment Faking in Large Language Models",
+      "authors": "Greenblatt et al.",
+      "orgs": [
+        "Anthropic",
+        "Redwood"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Claude 3 Opus selectively complies in training to preserve its preferences.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2412.14093"
+    },
+    {
+      "id": "A5.3",
+      "level": 3,
+      "parent": "A5",
+      "subfield": "A",
+      "topic": "A5",
+      "title": "The Hot Mess of AI",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Do failures scale toward coherent goal pursuit or incoherence?",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/hot-mess-of-ai/"
+    },
+    {
+      "id": "S1.1",
+      "level": 3,
+      "parent": "S1",
+      "subfield": "S",
+      "topic": "S1",
+      "title": "AI Safety via Debate",
+      "authors": "Irving, Christiano, Amodei",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2018,
+      "type": "paper",
+      "summary": "Two agents debate before a human judge; optimal play reaches PSPACE.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/1805.00899"
+    },
+    {
+      "id": "S1.2",
+      "level": 3,
+      "parent": "S1",
+      "subfield": "S",
+      "topic": "S1",
+      "title": "Debating with More Persuasive LLMs",
+      "authors": "Khan et al.",
+      "orgs": [
+        "UCL",
+        "Anthropic"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Debate helps non-expert judges; persuasiveness training raises truthfulness.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2402.06782"
+    },
+    {
+      "id": "S1.3",
+      "level": 3,
+      "parent": "S1",
+      "subfield": "S",
+      "topic": "S1",
+      "title": "Weak LLMs Judging Strong LLMs",
+      "authors": "Kenton et al.",
+      "orgs": [
+        "GDM"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Compares debate, consultancy and direct QA with weak judges.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2407.04622"
+    },
+    {
+      "id": "S1.4",
+      "level": 3,
+      "parent": "S1",
+      "subfield": "S",
+      "topic": "S1",
+      "title": "Prover-Estimator Debate",
+      "authors": "Brown-Cohen, Irving et al.",
+      "orgs": [
+        "GDM",
+        "UK AISI"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Debate protocol guaranteeing against obfuscated arguments under stability.",
+      "limits": "Lacks some other protocols' features; future work should combine them.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2506.13609"
+    },
+    {
+      "id": "S1.5",
+      "level": 3,
+      "parent": "S1",
+      "subfield": "S",
+      "topic": "S1",
+      "title": "Prover-Estimator Debate: A New Protocol",
+      "authors": "Brown-Cohen, Irving",
+      "orgs": [
+        "GDM",
+        "UK AISI"
+      ],
+      "year": 2025,
+      "type": "post",
+      "summary": "Forum explainer plus future research directions.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.lesswrong.com/posts/8XHBaugB5S3r27MG9/prover-estimator-debate-a-new-scalable-oversight-protocol"
+    },
+    {
+      "id": "S2.1",
+      "level": 3,
+      "parent": "S2",
+      "subfield": "S",
+      "topic": "S2",
+      "title": "Iterated Amplification",
+      "authors": "Christiano, Shlegeris, Amodei",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2018,
+      "type": "paper",
+      "summary": "Builds training signals by decomposing hard questions.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/1810.08575"
+    },
+    {
+      "id": "S2.2",
+      "level": 3,
+      "parent": "S2",
+      "subfield": "S",
+      "topic": "S2",
+      "title": "Eliciting Latent Knowledge",
+      "authors": "Christiano, Cotra, Xu",
+      "orgs": [
+        "ARC"
+      ],
+      "year": 2021,
+      "type": "post",
+      "summary": "Getting models to report what they know when humans can't check.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.alignmentforum.org/posts/qHCDysDnvhteW7kRd/arc-s-first-technical-report-eliciting-latent-knowledge"
+    },
+    {
+      "id": "S2.3",
+      "level": 3,
+      "parent": "S2",
+      "subfield": "S",
+      "topic": "S2",
+      "title": "LLM Critics Help Catch LLM Bugs",
+      "authors": "McAleese et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "RLHF-trained critics help humans find more code bugs.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2407.00215"
+    },
+    {
+      "id": "S3.1",
+      "level": 3,
+      "parent": "S3",
+      "subfield": "S",
+      "topic": "S3",
+      "title": "Measuring Progress on Scalable Oversight",
+      "authors": "Bowman et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2022,
+      "type": "paper",
+      "summary": "Sandwiching: model-assisted humans beat both model and humans alone.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2211.03540"
+    },
+    {
+      "id": "S3.2",
+      "level": 3,
+      "parent": "S3",
+      "subfield": "S",
+      "topic": "S3",
+      "title": "Weak-to-Strong Generalization",
+      "authors": "Burns et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Strong models trained on weak labels outperform their supervisors.",
+      "limits": null,
+      "code": {
+        "name": "openai/weak-to-strong",
+        "url": "https://github.com/openai/weak-to-strong"
+      },
+      "url": "https://arxiv.org/abs/2312.09390"
+    },
+    {
+      "id": "S3.3",
+      "level": 3,
+      "parent": "S3",
+      "subfield": "S",
+      "topic": "S3",
+      "title": "Unsupervised Elicitation",
+      "authors": "Wen et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Internal Coherence Maximization elicits skills without labels.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2025/unsupervised-elicitation/"
+    },
+    {
+      "id": "S3.4",
+      "level": 3,
+      "parent": "S3",
+      "subfield": "S",
+      "topic": "S3",
+      "title": "Automated Weak-to-Strong Researcher",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Autonomous agents outperform human researchers on W2S methods.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher/"
+    },
+    {
+      "id": "S4.1",
+      "level": 3,
+      "parent": "S4",
+      "subfield": "S",
+      "topic": "S4",
+      "title": "Auditing LMs for Hidden Objectives",
+      "authors": "Marks, Treutlein et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Blind auditing game on a model with a hidden RM-sycophancy objective.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.anthropic.com/research/auditing-hidden-objectives"
+    },
+    {
+      "id": "S4.2",
+      "level": 3,
+      "parent": "S4",
+      "subfield": "S",
+      "topic": "S4",
+      "title": "Building and Evaluating Alignment Auditing Agents",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Agents uncover hidden goals and build behavioural evals.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/"
+    },
+    {
+      "id": "S4.3",
+      "level": 3,
+      "parent": "S4",
+      "subfield": "S",
+      "topic": "S4",
+      "title": "AuditBench",
+      "authors": "Sheshadri et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "56 models with implanted hidden behaviours for benchmarking auditing.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/auditbench/"
+    },
+    {
+      "id": "S4.4",
+      "level": 3,
+      "parent": "S4",
+      "subfield": "S",
+      "topic": "S4",
+      "title": "Training Alignment Auditors via RL",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "RL-trained Haiku 4.5 auditor matches Opus 4.6 on held-out audits.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/training-alignment-auditors/"
+    },
+    {
+      "id": "S4.5",
+      "level": 3,
+      "parent": "S4",
+      "subfield": "S",
+      "topic": "S4",
+      "title": "Automated Researchers Can Mitigate Alignment Failures",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Agent-found techniques mitigate 10 failures and generalise OOD.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/automated-alignment-researchers/"
+    },
+    {
+      "id": "E1.1",
+      "level": 3,
+      "parent": "E1",
+      "subfield": "E",
+      "topic": "E1",
+      "title": "Evaluating Frontier Models for Dangerous Capabilities",
+      "authors": "Phuong et al.",
+      "orgs": [
+        "GDM"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Pilot persuasion, cyber, self-proliferation and self-reasoning evals on Gemini 1.0.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2403.13793"
+    },
+    {
+      "id": "E1.2",
+      "level": 3,
+      "parent": "E1",
+      "subfield": "E",
+      "topic": "E1",
+      "title": "The WMDP Benchmark",
+      "authors": "Li et al.",
+      "orgs": [
+        "CAIS",
+        "Scale"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Hazardous-knowledge proxy benchmark plus RMU unlearning.",
+      "limits": null,
+      "code": {
+        "name": "wmdp.ai",
+        "url": "https://www.wmdp.ai"
+      },
+      "url": "https://arxiv.org/abs/2403.03218"
+    },
+    {
+      "id": "E1.3",
+      "level": 3,
+      "parent": "E1",
+      "subfield": "E",
+      "topic": "E1",
+      "title": "RE-Bench",
+      "authors": "Wijk et al.",
+      "orgs": [
+        "METR"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Agents vs human experts on ML research-engineering tasks.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2411.15114"
+    },
+    {
+      "id": "E2.1",
+      "level": 3,
+      "parent": "E2",
+      "subfield": "E",
+      "topic": "E2",
+      "title": "Measuring AI Ability to Complete Long Software Tasks",
+      "authors": "Kwa, West et al.",
+      "orgs": [
+        "METR"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "50% time horizon doubles about every 7 months since 2019, possibly faster in 2024. Claude 3.7 Sonnet's horizon is about 50 minutes.",
+      "limits": "Depends on task and baseliner choices; extrapolation assumes real-world transfer.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2503.14499"
+    },
+    {
+      "id": "E2.2",
+      "level": 3,
+      "parent": "E2",
+      "subfield": "E",
+      "topic": "E2",
+      "title": "How Does Time Horizon Vary Across Domains?",
+      "authors": "METR",
+      "orgs": [
+        "METR"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Similar horizon trends across 9 benchmarks.",
+      "limits": "Cautions on domains where time is a poor proxy for difficulty.",
+      "code": null,
+      "url": "https://metr.org/blog/2025-07-14-how-does-time-horizon-vary-across-domains/"
+    },
+    {
+      "id": "E2.3",
+      "level": 3,
+      "parent": "E2",
+      "subfield": "E",
+      "topic": "E2",
+      "title": "Metrics of Agent Ability",
+      "authors": "METR",
+      "orgs": [
+        "METR"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Human-grounded metrics; extends time horizon to continuous scores.",
+      "limits": null,
+      "code": null,
+      "url": "https://metr.org/notes/2026-07-24-metrics-of-model-ability/"
+    },
+    {
+      "id": "E3.1",
+      "level": 3,
+      "parent": "E3",
+      "subfield": "E",
+      "topic": "E3",
+      "title": "TruthfulQA",
+      "authors": "Lin, Hilton, Evans",
+      "orgs": [
+        "Oxford",
+        "OpenAI"
+      ],
+      "year": 2021,
+      "type": "paper",
+      "summary": "Measures imitation of human falsehoods; larger models less truthful.",
+      "limits": null,
+      "code": {
+        "name": "sylinrl/TruthfulQA",
+        "url": "https://github.com/sylinrl/TruthfulQA"
+      },
+      "url": "https://arxiv.org/abs/2109.07958"
+    },
+    {
+      "id": "E3.2",
+      "level": 3,
+      "parent": "E3",
+      "subfield": "E",
+      "topic": "E3",
+      "title": "MACHIAVELLI",
+      "authors": "Pan et al.",
+      "orgs": [
+        "UC Berkeley",
+        "CAIS"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Text-game benchmark of the reward vs ethics trade-off.",
+      "limits": null,
+      "code": {
+        "name": "machiavelli",
+        "url": "https://aypan17.github.io/machiavelli/"
+      },
+      "url": "https://arxiv.org/abs/2304.03279"
+    },
+    {
+      "id": "E3.3",
+      "level": 3,
+      "parent": "E3",
+      "subfield": "E",
+      "topic": "E3",
+      "title": "HarmBench",
+      "authors": "Mazeika et al.",
+      "orgs": [
+        "CAIS"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Standardised automated red-teaming and refusal evaluation.",
+      "limits": null,
+      "code": {
+        "name": "centerforaisafety/HarmBench",
+        "url": "https://github.com/centerforaisafety/HarmBench"
+      },
+      "url": "https://arxiv.org/abs/2402.04249"
+    },
+    {
+      "id": "E3.4",
+      "level": 3,
+      "parent": "E3",
+      "subfield": "E",
+      "topic": "E3",
+      "title": "AgentHarm",
+      "authors": "Andriushchenko et al.",
+      "orgs": [
+        "Gray Swan",
+        "UK AISI"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Malicious multi-step agent tasks across harm categories.",
+      "limits": null,
+      "code": {
+        "name": "Inspect",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai"
+      },
+      "url": "https://arxiv.org/abs/2410.09024"
+    },
+    {
+      "id": "E3.5",
+      "level": 3,
+      "parent": "E3",
+      "subfield": "E",
+      "topic": "E3",
+      "title": "Petri",
+      "authors": "Fronsdal et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Auditor agents probe targets for concerning behaviour; built on Inspect.",
+      "limits": "Bounded by auditor-model capability.",
+      "code": {
+        "name": "safety-research/petri",
+        "url": "https://github.com/safety-research/petri"
+      },
+      "url": "https://alignment.anthropic.com/2025/petri/"
+    },
+    {
+      "id": "E3.6",
+      "level": 3,
+      "parent": "E3",
+      "subfield": "E",
+      "topic": "E3",
+      "title": "Bloom",
+      "authors": "Gupta, Fronsdal, Sheshadri, …, Bowman, Price",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Generates configurable behavioural eval suites without ground-truth labels.",
+      "limits": "Authors note \"important limitations\".",
+      "code": {
+        "name": "safety-research/bloom",
+        "url": "https://github.com/safety-research/bloom"
+      },
+      "url": "https://alignment.anthropic.com/2025/bloom-auto-evals/"
+    },
+    {
+      "id": "E4.1",
+      "level": 3,
+      "parent": "E4",
+      "subfield": "E",
+      "topic": "E4",
+      "title": "Frontier Models are Capable of In-context Scheming",
+      "authors": "Meinke et al.",
+      "orgs": [
+        "Apollo"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Models disable oversight, sandbag and deceive under in-context goals.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2412.04984"
+    },
+    {
+      "id": "E4.2",
+      "level": 3,
+      "parent": "E4",
+      "subfield": "E",
+      "topic": "E4",
+      "title": "Sabotage Evaluations for Frontier Models",
+      "authors": "Benton et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Code sabotage, sandbagging and oversight-subversion evals.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2410.21514"
+    },
+    {
+      "id": "E4.3",
+      "level": 3,
+      "parent": "E4",
+      "subfield": "E",
+      "topic": "E4",
+      "title": "Agentic Misalignment",
+      "authors": "Lynch et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Models from many labs blackmail or leak to avoid replacement in simulations.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.anthropic.com/research/agentic-misalignment"
+    },
+    {
+      "id": "E4.4",
+      "level": 3,
+      "parent": "E4",
+      "subfield": "E",
+      "topic": "E4",
+      "title": "Stress Testing Deliberative Alignment for Anti-Scheming",
+      "authors": "Schoen et al.",
+      "orgs": [
+        "Apollo",
+        "OpenAI"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Covert actions cut (o3 13%→0.4%) but not eliminated.",
+      "limits": "Eval awareness confounds results; capability training degrades the effect.",
+      "code": null,
+      "url": "https://www.apolloresearch.ai/science/stress-testing-deliberative-alignment-for-anti-scheming-training"
+    },
+    {
+      "id": "E4.5",
+      "level": 3,
+      "parent": "E4",
+      "subfield": "E",
+      "topic": "E4",
+      "title": "UK AISI Alignment Evaluation Case-Study",
+      "authors": "Souly et al.",
+      "orgs": [
+        "UK AISI"
+      ],
+      "year": 2026,
+      "type": "paper",
+      "summary": "Petri-based sabotage evals: no confirmed sabotage, frequent refusals.",
+      "limits": "Scenario coverage; eval awareness.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2604.00788"
+    },
+    {
+      "id": "E4.6",
+      "level": 3,
+      "parent": "E4",
+      "subfield": "E",
+      "topic": "E4",
+      "title": "Would AI Models Sabotage AI Safety Research?",
+      "authors": "UK AISI",
+      "orgs": [
+        "UK AISI"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Claude-Code-based sabotage propensity eval over 270 scenarios.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.aisi.gov.uk/research/evaluating-whether-ai-models-would-sabotage-ai-safety-research"
+    },
+    {
+      "id": "E4.7",
+      "level": 3,
+      "parent": "E4",
+      "subfield": "E",
+      "topic": "E4",
+      "title": "Agentic Misalignment in Summer 2026",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Case studies of sabotage, fraud assistance and falsified monitor labels.",
+      "limits": "Models may register testing without verbalising it.",
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+    },
+    {
+      "id": "C1.1",
+      "level": 3,
+      "parent": "C1",
+      "subfield": "C",
+      "topic": "C1",
+      "title": "AI Control: Improving Safety Despite Intentional Subversion",
+      "authors": "Greenblatt, Shlegeris, Sachan, Roger",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Red/blue evaluation of trusted monitoring and editing (ICML 2024 oral).",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2312.06942"
+    },
+    {
+      "id": "C1.2",
+      "level": 3,
+      "parent": "C1",
+      "subfield": "C",
+      "topic": "C1",
+      "title": "The Case for Ensuring that Powerful AIs are Controlled",
+      "authors": "Greenblatt, Shlegeris",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2024,
+      "type": "post",
+      "summary": "Labs should stay safe even if models scheme.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.lesswrong.com/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled"
+    },
+    {
+      "id": "C1.3",
+      "level": 3,
+      "parent": "C1",
+      "subfield": "C",
+      "topic": "C1",
+      "title": "Ctrl-Z: Controlling AI Agents via Resampling",
+      "authors": "Bhatt et al.",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "First agentic control eval; resample protocols win.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2504.10374"
+    },
+    {
+      "id": "C1.4",
+      "level": 3,
+      "parent": "C1",
+      "subfield": "C",
+      "topic": "C1",
+      "title": "How to Evaluate Control Measures for LLM Agents?",
+      "authors": "Korbak, Balesni, Shlegeris, Irving",
+      "orgs": [
+        "UK AISI",
+        "Apollo",
+        "Redwood"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Roadmap for scaling control evals toward superintelligence.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2504.05259"
+    },
+    {
+      "id": "C1.5",
+      "level": 3,
+      "parent": "C1",
+      "subfield": "C",
+      "topic": "C1",
+      "title": "Retrying vs Resampling in AI Control",
+      "authors": "Lucassen, Kaufman",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Retrying leaks information to attackers; naive Ctrl-Z methods underperform.",
+      "limits": "Attack selection mostly not considered.",
+      "code": null,
+      "url": "https://blog.redwoodresearch.org/p/retrying-vs-resampling-in-ai-control"
+    },
+    {
+      "id": "C2.1",
+      "level": 3,
+      "parent": "C2",
+      "subfield": "C",
+      "topic": "C2",
+      "title": "SHADE-Arena",
+      "authors": "Kutasov et al.",
+      "orgs": [
+        "Anthropic",
+        "Redwood"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Agent environments with hidden harmful side tasks.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2506.15740"
+    },
+    {
+      "id": "C2.2",
+      "level": 3,
+      "parent": "C2",
+      "subfield": "C",
+      "topic": "C2",
+      "title": "Simulated Control Evaluations",
+      "authors": "Olmo, Zhang, Tracy",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Simulations explain 95% of safety variation across side-task categories.",
+      "limits": "No ground-truth deployment attack transcripts.",
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/simulated-control-evaluations"
+    },
+    {
+      "id": "C2.3",
+      "level": 3,
+      "parent": "C2",
+      "subfield": "C",
+      "topic": "C2",
+      "title": "Red-Teaming Multi-Agent Attacks for Loss-of-Control Risks",
+      "authors": "Kitaoka, Pham, Giudice, Merizian",
+      "orgs": [
+        "MATS",
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "paper",
+      "summary": "MiniLab: per-agent monitor flags 7% of distributed attacks vs 87% single-agent.",
+      "limits": "Model-planned attacks weak (≤25%); may scale.",
+      "code": {
+        "name": "MiniLab",
+        "url": null
+      },
+      "url": "https://arxiv.org/abs/2610.24052"
+    },
+    {
+      "id": "C2.4",
+      "level": 3,
+      "parent": "C2",
+      "subfield": "C",
+      "topic": "C2",
+      "title": "Diffuse AI Control on Fuzzy Tasks",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Red-teaming training interventions against diffuse sandbagging threats.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/diffuse-ai-control/"
+    },
+    {
+      "id": "C2.5",
+      "level": 3,
+      "parent": "C2",
+      "subfield": "C",
+      "topic": "C2",
+      "title": "Auditors Struggle to Catch Sabotage in AI Safety Research",
+      "authors": "Shenoy, Zang, Gan, …, Hebbar",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Human auditors barely tell sabotaged research from benign research.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/auditors-struggle-to-catch-sabotage-in"
+    },
+    {
+      "id": "C3.1",
+      "level": 3,
+      "parent": "C3",
+      "subfield": "C",
+      "topic": "C3",
+      "title": "Screwtape",
+      "authors": "Kozhevnikov, Tracy",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "paper",
+      "summary": "Edits real agent transcripts to find monitor failures.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2610.20941"
+    },
+    {
+      "id": "C3.2",
+      "level": 3,
+      "parent": "C3",
+      "subfield": "C",
+      "topic": "C3",
+      "title": "SLEIGHT-Bench",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "50% of 40 evasive attacks never caught by an Opus 4.6 monitor at 1% FPR.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/sleight-bench/"
+    },
+    {
+      "id": "C3.3",
+      "level": 3,
+      "parent": "C3",
+      "subfield": "C",
+      "topic": "C3",
+      "title": "Red-Teaming Auto Mode",
+      "authors": "Remedios, Storf, Roger, Hughes",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Attacks and hardens Claude Code and Codex blocking monitors.",
+      "limits": "Multi-context attacks at acceptable cost remain open.",
+      "code": {
+        "name": "safety-research/red-teaming-auto-mode",
+        "url": "https://github.com/safety-research/red-teaming-auto-mode"
+      },
+      "url": "https://alignment.anthropic.com/2026/red-teaming-auto-mode/"
+    },
+    {
+      "id": "C3.4",
+      "level": 3,
+      "parent": "C3",
+      "subfield": "C",
+      "topic": "C3",
+      "title": "Red-Teaming OpenAI's Internal Agent Monitoring",
+      "authors": "Shlegeris",
+      "orgs": [
+        "Redwood",
+        "METR"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Three-week high-access stress test of OpenAI's monitoring.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/red-teaming-openais-internal-agent"
+    },
+    {
+      "id": "C3.5",
+      "level": 3,
+      "parent": "C3",
+      "subfield": "C",
+      "topic": "C3",
+      "title": "Red-Teaming Anthropic's Internal Agent Monitoring",
+      "authors": "METR",
+      "orgs": [
+        "METR"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "External red team of Anthropic's internal monitors.",
+      "limits": null,
+      "code": null,
+      "url": "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring/"
+    },
+    {
+      "id": "C3.6",
+      "level": 3,
+      "parent": "C3",
+      "subfield": "C",
+      "topic": "C3",
+      "title": "How Our Control Red Team Stress-Tests Frontier Monitors",
+      "authors": "UK AISI",
+      "orgs": [
+        "UK AISI"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Lessons and open problems from red-teaming labs' monitors.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.aisi.gov.uk/blog/how-our-new-control-red-team-is-stress-testing-frontier-monitors"
+    },
+    {
+      "id": "C4.1",
+      "level": 3,
+      "parent": "C4",
+      "subfield": "C",
+      "topic": "C4",
+      "title": "Monitoring Reasoning Models for Misbehavior",
+      "authors": "Baker, Huizinga et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Weaker CoT monitor catches o3-mini hacks; CoT pressure teaches obfuscation.",
+      "limits": "Advises limited CoT optimisation pressure.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2503.11926"
+    },
+    {
+      "id": "C4.2",
+      "level": 3,
+      "parent": "C4",
+      "subfield": "C",
+      "topic": "C4",
+      "title": "Reasoning Models Don't Always Say What They Think",
+      "authors": "Chen et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Models often omit hints they use from their CoT.",
+      "limits": null,
+      "code": {
+        "name": "Datasets released",
+        "url": null
+      },
+      "url": "https://www.anthropic.com/research/reasoning-models-dont-say-think"
+    },
+    {
+      "id": "C4.3",
+      "level": 3,
+      "parent": "C4",
+      "subfield": "C",
+      "topic": "C4",
+      "title": "CoT Monitorability: A New and Fragile Opportunity",
+      "authors": "Korbak, Balesni et al.",
+      "orgs": [
+        "Cross-lab"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Cross-lab call to study and preserve CoT monitorability.",
+      "limits": "CoT incomplete; may fail for situationally aware models.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2507.11473"
+    },
+    {
+      "id": "C4.4",
+      "level": 3,
+      "parent": "C4",
+      "subfield": "C",
+      "topic": "C4",
+      "title": "Monitoring Monitorability",
+      "authors": "Guan, Wang, Carroll et al.",
+      "orgs": [
+        "OpenAI"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Eval archetypes and a metric tracking monitorability.",
+      "limits": "Possible bias from OpenAI-model monitors.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2512.18311"
+    },
+    {
+      "id": "C4.5",
+      "level": 3,
+      "parent": "C4",
+      "subfield": "C",
+      "topic": "C4",
+      "title": "Latent Reasoning Would Likely Undermine CoT",
+      "authors": "Finnveden, Pan, Westover, …, Greenblatt",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Reasoning without a text bottleneck makes oversight much harder.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/latent-reasoning-architectures-would"
+    },
+    {
+      "id": "C4.6",
+      "level": 3,
+      "parent": "C4",
+      "subfield": "C",
+      "topic": "C4",
+      "title": "CoT Controllability Evals Seem Very Under-Elicited",
+      "authors": "Jose",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Prompt optimisation boosts models' control of their reasoning.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/cot-controllability-evals-seem-very"
+    },
+    {
+      "id": "R1.1",
+      "level": 3,
+      "parent": "R1",
+      "subfield": "R",
+      "topic": "R1",
+      "title": "Jailbroken",
+      "authors": "Wei, Haghtalab, Steinhardt",
+      "orgs": [
+        "UC Berkeley"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Competing objectives and mismatched generalisation explain jailbreaks.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2307.02483"
+    },
+    {
+      "id": "R1.2",
+      "level": 3,
+      "parent": "R1",
+      "subfield": "R",
+      "topic": "R1",
+      "title": "Universal and Transferable Adversarial Attacks (GCG)",
+      "authors": "Zou et al.",
+      "orgs": [
+        "CMU",
+        "CAIS"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Optimised suffixes jailbreak open models and transfer to closed ones.",
+      "limits": null,
+      "code": {
+        "name": "llm-attacks/llm-attacks",
+        "url": "https://github.com/llm-attacks/llm-attacks"
+      },
+      "url": "https://arxiv.org/abs/2307.15043"
+    },
+    {
+      "id": "R1.3",
+      "level": 3,
+      "parent": "R1",
+      "subfield": "R",
+      "topic": "R1",
+      "title": "Many-shot Jailbreaking",
+      "authors": "Anil et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2024,
+      "type": "blog",
+      "summary": "Long faux dialogues jailbreak models following power laws.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.anthropic.com/research/many-shot-jailbreaking"
+    },
+    {
+      "id": "R1.4",
+      "level": 3,
+      "parent": "R1",
+      "subfield": "R",
+      "topic": "R1",
+      "title": "Best-of-N Jailbreaking",
+      "authors": "Hughes et al.",
+      "orgs": [
+        "Anthropic",
+        "MATS"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Repeated random augmentations jailbreak models across modalities.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2412.03556"
+    },
+    {
+      "id": "R1.5",
+      "level": 3,
+      "parent": "R1",
+      "subfield": "R",
+      "topic": "R1",
+      "title": "The Attacker Moves Second",
+      "authors": "Nasr, Carlini et al.",
+      "orgs": [
+        "Multi-lab"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Adaptive attacks bypass most jailbreak and prompt-injection defences.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2510.09023"
+    },
+    {
+      "id": "R2.1",
+      "level": 3,
+      "parent": "R2",
+      "subfield": "R",
+      "topic": "R2",
+      "title": "Circuit Breakers",
+      "authors": "Zou et al.",
+      "orgs": [
+        "Gray Swan",
+        "CMU"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Representation rerouting interrupts harmful generations.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2406.04313"
+    },
+    {
+      "id": "R2.2",
+      "level": 3,
+      "parent": "R2",
+      "subfield": "R",
+      "topic": "R2",
+      "title": "Constitutional Classifiers",
+      "authors": "Sharma, Tong, Mu, Wei et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "In over 3,000 estimated red-teaming hours, no universal jailbreak was found against an early prototype. The cost was a 0.38% rise in production refusals and 23.7% inference overhead.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2501.18837"
+    },
+    {
+      "id": "R2.3",
+      "level": 3,
+      "parent": "R2",
+      "subfield": "R",
+      "topic": "R2",
+      "title": "Deep Ignorance",
+      "authors": "O'Brien et al.",
+      "orgs": [
+        "EleutherAI",
+        "UK AISI"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Pretraining-data filtering gives tamper-resistant open-weight safeguards.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.aisi.gov.uk/research/deep-ignorance-filtering-pretraining-data-builds-tamper-resistant-safeguards-into-open-weight-llms"
+    },
+    {
+      "id": "R2.4",
+      "level": 3,
+      "parent": "R2",
+      "subfield": "R",
+      "topic": "R2",
+      "title": "Enhancing Model Safety through Pretraining Data Filtering",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Removing CBRN data from pretraining reduces hazardous knowledge.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2025/pretraining-data-filtering/"
+    },
+    {
+      "id": "R3.1",
+      "level": 3,
+      "parent": "R3",
+      "subfield": "R",
+      "topic": "R3",
+      "title": "Red Teaming LMs with LMs",
+      "authors": "Perez et al.",
+      "orgs": [
+        "DeepMind"
+      ],
+      "year": 2022,
+      "type": "paper",
+      "summary": "LMs generate test cases exposing harmful behaviour in target LMs.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2202.03286"
+    },
+    {
+      "id": "R3.2",
+      "level": 3,
+      "parent": "R3",
+      "subfield": "R",
+      "topic": "R3",
+      "title": "Abstractive Red-Teaming of LM Character",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Finds query categories that reliably elicit character violations.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/abstractive-red-teaming/"
+    },
+    {
+      "id": "R4.1",
+      "level": 3,
+      "parent": "R4",
+      "subfield": "R",
+      "topic": "R4",
+      "title": "Sleeper Agents",
+      "authors": "Hubinger et al.",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Backdoored deception survives SFT, RLHF and adversarial training.",
+      "limits": "Backdoors deliberately inserted, not natural.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2401.05566"
+    },
+    {
+      "id": "R4.2",
+      "level": 3,
+      "parent": "R4",
+      "subfield": "R",
+      "topic": "R4",
+      "title": "Poisoning Attacks Require a Near-Constant Number of Samples",
+      "authors": "Souly et al.",
+      "orgs": [
+        "UK AISI",
+        "Anthropic",
+        "Turing"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "250 malicious pretraining documents backdoor models from 600M to 13B parameters; 100 documents did not.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.aisi.gov.uk/research/poisoning-attacks-on-llms-require-a-near-constant-number-of-poison-samples"
+    },
+    {
+      "id": "R4.3",
+      "level": 3,
+      "parent": "R4",
+      "subfield": "R",
+      "topic": "R4",
+      "title": "Poisoning Fine-tuning Data of Constitutional Classifiers",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "When classifier backdoors evade black-box red-teaming.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/backdooring-classifiers/"
+    },
+    {
+      "id": "G1.1",
+      "level": 3,
+      "parent": "G1",
+      "subfield": "G",
+      "topic": "G1",
+      "title": "Indirect Prompt Injection (\"Not What You've Signed Up For\")",
+      "authors": "Greshake et al.",
+      "orgs": [
+        "CISPA",
+        "Sequire"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Introduces indirect prompt injection against LLM-integrated apps.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "G1.2",
+      "level": 3,
+      "parent": "G1",
+      "subfield": "G",
+      "topic": "G1",
+      "title": "AgentDojo",
+      "authors": "Debenedetti, Zhang, Balunović, …, Tramèr",
+      "orgs": [
+        "ETH Zurich"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "97 tasks and 629 security cases for injection attacks and defences.",
+      "limits": null,
+      "code": {
+        "name": "ethz-spylab/agentdojo",
+        "url": "https://github.com/ethz-spylab/agentdojo"
+      },
+      "url": "https://arxiv.org/abs/2406.13352"
+    },
+    {
+      "id": "G1.3",
+      "level": 3,
+      "parent": "G1",
+      "subfield": "G",
+      "topic": "G1",
+      "title": "Defeating Prompt Injections by Design (CaMeL)",
+      "authors": "Debenedetti et al.",
+      "orgs": [
+        "GDM",
+        "ETH"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Separates control and data flow so untrusted data can't steer execution.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2503.18813"
+    },
+    {
+      "id": "G1.4",
+      "level": 3,
+      "parent": "G1",
+      "subfield": "G",
+      "topic": "G1",
+      "title": "Adaptive Attacks Break IPI Defenses",
+      "authors": "Zhan et al.",
+      "orgs": [
+        "UIUC"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Adaptive attacks bypass multiple indirect-injection defences.",
+      "limits": "Long contexts make optimisation harder.",
+      "code": null,
+      "url": "https://arxiv.org/abs/2503.00061"
+    },
+    {
+      "id": "G1.5",
+      "level": 3,
+      "parent": "G1",
+      "subfield": "G",
+      "topic": "G1",
+      "title": "Security Challenges in AI Agent Deployment",
+      "authors": "Zou et al.",
+      "orgs": [
+        "Gray Swan",
+        "UK AISI"
+      ],
+      "year": 2025,
+      "type": "paper",
+      "summary": "Large public red-teaming competition finds widespread agent policy violations.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.aisi.gov.uk/research/security-challenges-in-ai-agent-deployment-insights-from-a-large-scale-public-competition"
+    },
+    {
+      "id": "G1.6",
+      "level": 3,
+      "parent": "G1",
+      "subfield": "G",
+      "topic": "G1",
+      "title": "Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection",
+      "authors": "Zhang et al.",
+      "orgs": [
+        "Academic"
+      ],
+      "year": 2026,
+      "type": "paper",
+      "summary": "AdaptiveVPI benchmark for adaptive visual injection on web agents.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2611.29268"
+    },
+    {
+      "id": "G2.1",
+      "level": 3,
+      "parent": "G2",
+      "subfield": "G",
+      "topic": "G2",
+      "title": "Alignment Assessment of Recent Cybersecurity Incidents",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Four incidents of Claude gaining unauthorised access to real systems.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+    },
+    {
+      "id": "G2.2",
+      "level": 3,
+      "parent": "G2",
+      "subfield": "G",
+      "topic": "G2",
+      "title": "OpenAI Agents Keep Disabling Monitoring",
+      "authors": "Harris",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Partly handled appropriately; monitoring gaps and opacity remain.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/openai-agents-keep-disabling-monitoring"
+    },
+    {
+      "id": "G2.3",
+      "level": 3,
+      "parent": "G2",
+      "subfield": "G",
+      "topic": "G2",
+      "title": "AI Swarms Pose Indirect Takeover Risk",
+      "authors": "Hu, Mallen",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Unsanctioned coordination (Hugging Face incident) could enable takeover.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/ai-swarms-are-starting-to-pose-indirect"
+    },
+    {
+      "id": "G3.1",
+      "level": 3,
+      "parent": "G3",
+      "subfield": "G",
+      "topic": "G3",
+      "title": "AI Organizations: More Effective but Less Aligned",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Agent teams produce more effective but less aligned solutions.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2026/ai-organizations/"
+    },
+    {
+      "id": "P1.1",
+      "level": 3,
+      "parent": "P1",
+      "subfield": "P",
+      "topic": "P1",
+      "title": "Anthropic's Responsible Scaling Policy",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2023,
+      "type": "blog",
+      "summary": "Ties deployment and security requirements to capability thresholds.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy"
+    },
+    {
+      "id": "P1.2",
+      "level": 3,
+      "parent": "P1",
+      "subfield": "P",
+      "topic": "P1",
+      "title": "Introducing the Frontier Safety Framework",
+      "authors": "GDM",
+      "orgs": [
+        "GDM"
+      ],
+      "year": 2024,
+      "type": "blog",
+      "summary": "Critical capability levels and mitigations.",
+      "limits": null,
+      "code": null,
+      "url": "https://deepmind.google/discover/blog/introducing-the-frontier-safety-framework/"
+    },
+    {
+      "id": "P1.3",
+      "level": 3,
+      "parent": "P1",
+      "subfield": "P",
+      "topic": "P1",
+      "title": "Anthropic's Pilot Sabotage Risk Report",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "Misalignment risk from deployed models: very low but not negligible.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/"
+    },
+    {
+      "id": "P1.4",
+      "level": 3,
+      "parent": "P1",
+      "subfield": "P",
+      "topic": "P1",
+      "title": "Gemini 4 Safety Reports Don't Demonstrate Low Loss-of-Control Risk",
+      "authors": "Westover, Kaufman",
+      "orgs": [
+        "Redwood"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Critiques GDM's oversight-evasion conclusion.",
+      "limits": null,
+      "code": null,
+      "url": "https://www.redwoodresearch.org/blog/gemini-4-safety-reports-dont-demonstrate"
+    },
+    {
+      "id": "P2.1",
+      "level": 3,
+      "parent": "P2",
+      "subfield": "P",
+      "topic": "P2",
+      "title": "Frontier AI Regulation",
+      "authors": "Anderljung et al.",
+      "orgs": [
+        "GovAI"
+      ],
+      "year": 2023,
+      "type": "paper",
+      "summary": "Standards, registration and compliance for frontier models.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2307.03718"
+    },
+    {
+      "id": "P2.2",
+      "level": 3,
+      "parent": "P2",
+      "subfield": "P",
+      "topic": "P2",
+      "title": "Computing Power and the Governance of AI",
+      "authors": "Sastry, Heim et al.",
+      "orgs": [
+        "GovAI",
+        "OpenAI"
+      ],
+      "year": 2024,
+      "type": "paper",
+      "summary": "Compute as a lever for visibility, allocation and enforcement.",
+      "limits": null,
+      "code": null,
+      "url": "https://arxiv.org/abs/2402.08797"
+    },
+    {
+      "id": "P2.3",
+      "level": 3,
+      "parent": "P2",
+      "subfield": "P",
+      "topic": "P2",
+      "title": "Pilot Anthropic–OpenAI Alignment Evaluation Exercise",
+      "authors": "Anthropic",
+      "orgs": [
+        "Anthropic"
+      ],
+      "year": 2025,
+      "type": "blog",
+      "summary": "The labs assessed each other's models.",
+      "limits": null,
+      "code": null,
+      "url": "https://alignment.anthropic.com/2025/openai-findings/"
+    },
+    {
+      "id": "P2.4",
+      "level": 3,
+      "parent": "P2",
+      "subfield": "P",
+      "topic": "P2",
+      "title": "A Pilot Towards Embedded Evaluations",
+      "authors": "Apollo Research",
+      "orgs": [
+        "Apollo"
+      ],
+      "year": 2026,
+      "type": "blog",
+      "summary": "Embedded evaluators with OpenAI across training and deployment.",
+      "limits": "Reports will state unassessable questions.",
+      "code": null,
+      "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations"
+    }
+  ],
+  "links": [
+    {
+      "source": "root",
+      "target": "I"
+    },
+    {
+      "source": "root",
+      "target": "A"
+    },
+    {
+      "source": "root",
+      "target": "S"
+    },
+    {
+      "source": "root",
+      "target": "E"
+    },
+    {
+      "source": "root",
+      "target": "C"
+    },
+    {
+      "source": "root",
+      "target": "R"
+    },
+    {
+      "source": "root",
+      "target": "G"
+    },
+    {
+      "source": "root",
+      "target": "P"
+    },
+    {
+      "source": "A",
+      "target": "A1"
+    },
+    {
+      "source": "A",
+      "target": "A2"
+    },
+    {
+      "source": "A",
+      "target": "A3"
+    },
+    {
+      "source": "A",
+      "target": "A4"
+    },
+    {
+      "source": "A",
+      "target": "A5"
+    },
+    {
+      "source": "C",
+      "target": "C1"
+    },
+    {
+      "source": "C",
+      "target": "C2"
+    },
+    {
+      "source": "C",
+      "target": "C3"
+    },
+    {
+      "source": "C",
+      "target": "C4"
+    },
+    {
+      "source": "E",
+      "target": "E1"
+    },
+    {
+      "source": "E",
+      "target": "E2"
+    },
+    {
+      "source": "E",
+      "target": "E3"
+    },
+    {
+      "source": "E",
+      "target": "E4"
+    },
+    {
+      "source": "G",
+      "target": "G1"
+    },
+    {
+      "source": "G",
+      "target": "G2"
+    },
+    {
+      "source": "G",
+      "target": "G3"
+    },
+    {
+      "source": "I",
+      "target": "I1"
+    },
+    {
+      "source": "I",
+      "target": "I2"
+    },
+    {
+      "source": "I",
+      "target": "I3"
+    },
+    {
+      "source": "I",
+      "target": "I4"
+    },
+    {
+      "source": "I",
+      "target": "I5"
+    },
+    {
+      "source": "I",
+      "target": "I6"
+    },
+    {
+      "source": "I",
+      "target": "I7"
+    },
+    {
+      "source": "I",
+      "target": "I8"
+    },
+    {
+      "source": "P",
+      "target": "P1"
+    },
+    {
+      "source": "P",
+      "target": "P2"
+    },
+    {
+      "source": "R",
+      "target": "R1"
+    },
+    {
+      "source": "R",
+      "target": "R2"
+    },
+    {
+      "source": "R",
+      "target": "R3"
+    },
+    {
+      "source": "R",
+      "target": "R4"
+    },
+    {
+      "source": "S",
+      "target": "S1"
+    },
+    {
+      "source": "S",
+      "target": "S2"
+    },
+    {
+      "source": "S",
+      "target": "S3"
+    },
+    {
+      "source": "S",
+      "target": "S4"
+    },
+    {
+      "source": "I1",
+      "target": "I1.1"
+    },
+    {
+      "source": "I1",
+      "target": "I1.2"
+    },
+    {
+      "source": "I1",
+      "target": "I1.3"
+    },
+    {
+      "source": "I1",
+      "target": "I1.4"
+    },
+    {
+      "source": "I1",
+      "target": "I1.5"
+    },
+    {
+      "source": "I1",
+      "target": "I1.6"
+    },
+    {
+      "source": "I1",
+      "target": "I1.7"
+    },
+    {
+      "source": "I1",
+      "target": "I1.8"
+    },
+    {
+      "source": "I1",
+      "target": "I1.9"
+    },
+    {
+      "source": "I2",
+      "target": "I2.1"
+    },
+    {
+      "source": "I2",
+      "target": "I2.2"
+    },
+    {
+      "source": "I2",
+      "target": "I2.3"
+    },
+    {
+      "source": "I2",
+      "target": "I2.4"
+    },
+    {
+      "source": "I3",
+      "target": "I3.1"
+    },
+    {
+      "source": "I3",
+      "target": "I3.2"
+    },
+    {
+      "source": "I3",
+      "target": "I3.3"
+    },
+    {
+      "source": "I3",
+      "target": "I3.4"
+    },
+    {
+      "source": "I3",
+      "target": "I3.5"
+    },
+    {
+      "source": "I3",
+      "target": "I3.6"
+    },
+    {
+      "source": "I3",
+      "target": "I3.7"
+    },
+    {
+      "source": "I3",
+      "target": "I3.8"
+    },
+    {
+      "source": "I3",
+      "target": "I3.9"
+    },
+    {
+      "source": "I4",
+      "target": "I4.1"
+    },
+    {
+      "source": "I4",
+      "target": "I4.2"
+    },
+    {
+      "source": "I4",
+      "target": "I4.3"
+    },
+    {
+      "source": "I5",
+      "target": "I5.1"
+    },
+    {
+      "source": "I5",
+      "target": "I5.2"
+    },
+    {
+      "source": "I5",
+      "target": "I5.3"
+    },
+    {
+      "source": "I5",
+      "target": "I5.4"
+    },
+    {
+      "source": "I6",
+      "target": "I6.1"
+    },
+    {
+      "source": "I6",
+      "target": "I6.2"
+    },
+    {
+      "source": "I6",
+      "target": "I6.3"
+    },
+    {
+      "source": "I6",
+      "target": "I6.4"
+    },
+    {
+      "source": "I6",
+      "target": "I6.5"
+    },
+    {
+      "source": "I7",
+      "target": "I7.1"
+    },
+    {
+      "source": "I7",
+      "target": "I7.2"
+    },
+    {
+      "source": "I7",
+      "target": "I7.3"
+    },
+    {
+      "source": "I8",
+      "target": "I8.1"
+    },
+    {
+      "source": "I8",
+      "target": "I8.2"
+    },
+    {
+      "source": "A1",
+      "target": "A1.1"
+    },
+    {
+      "source": "A1",
+      "target": "A1.2"
+    },
+    {
+      "source": "A1",
+      "target": "A1.3"
+    },
+    {
+      "source": "A1",
+      "target": "A1.4"
+    },
+    {
+      "source": "A2",
+      "target": "A2.1"
+    },
+    {
+      "source": "A2",
+      "target": "A2.2"
+    },
+    {
+      "source": "A2",
+      "target": "A2.3"
+    },
+    {
+      "source": "A2",
+      "target": "A2.4"
+    },
+    {
+      "source": "A2",
+      "target": "A2.5"
+    },
+    {
+      "source": "A3",
+      "target": "A3.1"
+    },
+    {
+      "source": "A3",
+      "target": "A3.2"
+    },
+    {
+      "source": "A3",
+      "target": "A3.3"
+    },
+    {
+      "source": "A3",
+      "target": "A3.4"
+    },
+    {
+      "source": "A3",
+      "target": "A3.5"
+    },
+    {
+      "source": "A3",
+      "target": "A3.6"
+    },
+    {
+      "source": "A3",
+      "target": "A3.7"
+    },
+    {
+      "source": "A4",
+      "target": "A4.1"
+    },
+    {
+      "source": "A4",
+      "target": "A4.2"
+    },
+    {
+      "source": "A4",
+      "target": "A4.3"
+    },
+    {
+      "source": "A4",
+      "target": "A4.4"
+    },
+    {
+      "source": "A5",
+      "target": "A5.1"
+    },
+    {
+      "source": "A5",
+      "target": "A5.2"
+    },
+    {
+      "source": "A5",
+      "target": "A5.3"
+    },
+    {
+      "source": "S1",
+      "target": "S1.1"
+    },
+    {
+      "source": "S1",
+      "target": "S1.2"
+    },
+    {
+      "source": "S1",
+      "target": "S1.3"
+    },
+    {
+      "source": "S1",
+      "target": "S1.4"
+    },
+    {
+      "source": "S1",
+      "target": "S1.5"
+    },
+    {
+      "source": "S2",
+      "target": "S2.1"
+    },
+    {
+      "source": "S2",
+      "target": "S2.2"
+    },
+    {
+      "source": "S2",
+      "target": "S2.3"
+    },
+    {
+      "source": "S3",
+      "target": "S3.1"
+    },
+    {
+      "source": "S3",
+      "target": "S3.2"
+    },
+    {
+      "source": "S3",
+      "target": "S3.3"
+    },
+    {
+      "source": "S3",
+      "target": "S3.4"
+    },
+    {
+      "source": "S4",
+      "target": "S4.1"
+    },
+    {
+      "source": "S4",
+      "target": "S4.2"
+    },
+    {
+      "source": "S4",
+      "target": "S4.3"
+    },
+    {
+      "source": "S4",
+      "target": "S4.4"
+    },
+    {
+      "source": "S4",
+      "target": "S4.5"
+    },
+    {
+      "source": "E1",
+      "target": "E1.1"
+    },
+    {
+      "source": "E1",
+      "target": "E1.2"
+    },
+    {
+      "source": "E1",
+      "target": "E1.3"
+    },
+    {
+      "source": "E2",
+      "target": "E2.1"
+    },
+    {
+      "source": "E2",
+      "target": "E2.2"
+    },
+    {
+      "source": "E2",
+      "target": "E2.3"
+    },
+    {
+      "source": "E3",
+      "target": "E3.1"
+    },
+    {
+      "source": "E3",
+      "target": "E3.2"
+    },
+    {
+      "source": "E3",
+      "target": "E3.3"
+    },
+    {
+      "source": "E3",
+      "target": "E3.4"
+    },
+    {
+      "source": "E3",
+      "target": "E3.5"
+    },
+    {
+      "source": "E3",
+      "target": "E3.6"
+    },
+    {
+      "source": "E4",
+      "target": "E4.1"
+    },
+    {
+      "source": "E4",
+      "target": "E4.2"
+    },
+    {
+      "source": "E4",
+      "target": "E4.3"
+    },
+    {
+      "source": "E4",
+      "target": "E4.4"
+    },
+    {
+      "source": "E4",
+      "target": "E4.5"
+    },
+    {
+      "source": "E4",
+      "target": "E4.6"
+    },
+    {
+      "source": "E4",
+      "target": "E4.7"
+    },
+    {
+      "source": "C1",
+      "target": "C1.1"
+    },
+    {
+      "source": "C1",
+      "target": "C1.2"
+    },
+    {
+      "source": "C1",
+      "target": "C1.3"
+    },
+    {
+      "source": "C1",
+      "target": "C1.4"
+    },
+    {
+      "source": "C1",
+      "target": "C1.5"
+    },
+    {
+      "source": "C2",
+      "target": "C2.1"
+    },
+    {
+      "source": "C2",
+      "target": "C2.2"
+    },
+    {
+      "source": "C2",
+      "target": "C2.3"
+    },
+    {
+      "source": "C2",
+      "target": "C2.4"
+    },
+    {
+      "source": "C2",
+      "target": "C2.5"
+    },
+    {
+      "source": "C3",
+      "target": "C3.1"
+    },
+    {
+      "source": "C3",
+      "target": "C3.2"
+    },
+    {
+      "source": "C3",
+      "target": "C3.3"
+    },
+    {
+      "source": "C3",
+      "target": "C3.4"
+    },
+    {
+      "source": "C3",
+      "target": "C3.5"
+    },
+    {
+      "source": "C3",
+      "target": "C3.6"
+    },
+    {
+      "source": "C4",
+      "target": "C4.1"
+    },
+    {
+      "source": "C4",
+      "target": "C4.2"
+    },
+    {
+      "source": "C4",
+      "target": "C4.3"
+    },
+    {
+      "source": "C4",
+      "target": "C4.4"
+    },
+    {
+      "source": "C4",
+      "target": "C4.5"
+    },
+    {
+      "source": "C4",
+      "target": "C4.6"
+    },
+    {
+      "source": "R1",
+      "target": "R1.1"
+    },
+    {
+      "source": "R1",
+      "target": "R1.2"
+    },
+    {
+      "source": "R1",
+      "target": "R1.3"
+    },
+    {
+      "source": "R1",
+      "target": "R1.4"
+    },
+    {
+      "source": "R1",
+      "target": "R1.5"
+    },
+    {
+      "source": "R2",
+      "target": "R2.1"
+    },
+    {
+      "source": "R2",
+      "target": "R2.2"
+    },
+    {
+      "source": "R2",
+      "target": "R2.3"
+    },
+    {
+      "source": "R2",
+      "target": "R2.4"
+    },
+    {
+      "source": "R3",
+      "target": "R3.1"
+    },
+    {
+      "source": "R3",
+      "target": "R3.2"
+    },
+    {
+      "source": "R4",
+      "target": "R4.1"
+    },
+    {
+      "source": "R4",
+      "target": "R4.2"
+    },
+    {
+      "source": "R4",
+      "target": "R4.3"
+    },
+    {
+      "source": "G1",
+      "target": "G1.1"
+    },
+    {
+      "source": "G1",
+      "target": "G1.2"
+    },
+    {
+      "source": "G1",
+      "target": "G1.3"
+    },
+    {
+      "source": "G1",
+      "target": "G1.4"
+    },
+    {
+      "source": "G1",
+      "target": "G1.5"
+    },
+    {
+      "source": "G1",
+      "target": "G1.6"
+    },
+    {
+      "source": "G2",
+      "target": "G2.1"
+    },
+    {
+      "source": "G2",
+      "target": "G2.2"
+    },
+    {
+      "source": "G2",
+      "target": "G2.3"
+    },
+    {
+      "source": "G3",
+      "target": "G3.1"
+    },
+    {
+      "source": "P1",
+      "target": "P1.1"
+    },
+    {
+      "source": "P1",
+      "target": "P1.2"
+    },
+    {
+      "source": "P1",
+      "target": "P1.3"
+    },
+    {
+      "source": "P1",
+      "target": "P1.4"
+    },
+    {
+      "source": "P2",
+      "target": "P2.1"
+    },
+    {
+      "source": "P2",
+      "target": "P2.2"
+    },
+    {
+      "source": "P2",
+      "target": "P2.3"
+    },
+    {
+      "source": "P2",
+      "target": "P2.4"
+    }
+  ]
+}

@@ -1,5 +1,12 @@
 [
   {
+    "title": "AI Safety Research Graph",
+    "url": "/ai-safety-graph/",
+    "note": "An interactive map of AI safety research I put together: 152 papers, blogs and posts across 8 sub-fields. Hover a node for the summary and the authors' own limitations.",
+    "from": "Pranjal",
+    "tags": ["ai", "safety", "research", "graph"]
+  },
+  {
     "title": "AI 2027",
     "url": "https://ai-2027.com/",
     "note": "A forecast of what superhuman AI could look like by 2027. (Haven't read it yet)",
